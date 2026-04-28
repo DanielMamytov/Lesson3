@@ -73,6 +73,16 @@ public class Main {
 //            System.out.println(j);
 //        }
 
+
+
+
+        // TEMIRLAN
+        // TEMIRLAN
+        // TEMIRLAN
+        // TEMIRLAN
+        // TEMIRLAN
+        // TEMIRLAN
+        // TEMIRLAN
     }
 
 
